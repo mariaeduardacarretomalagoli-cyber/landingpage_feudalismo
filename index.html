@@ -13,49 +13,82 @@
 
 		<nav>
 			<a href="#problema">O problema</a>
-			<a href="#solução">A solução</a>
-			<a href="#funcionalidades">Como funciona</a>
-
+			<a href="#solucao">A solução</a>
 			<a href="login.html" class="btn-login">Entrar</a>
 		</nav>
 	</header>
 
-	<section class="hero">
-		<div class="hero-content">
-			<span>EUROPA - ANO DE 1380</span>
+	<section class="inicio">
+		<p class="subtitulo">EUROPA - ANO DE 1380</p>
 
-			<h1>Quando o desconhecido gera medo, a informação se torna necessária.</h1>
+		<img src="img/images-removebg-preview.png" alt="" class="img1">
+		<h2>Quando o desconhecido <br> se transforma em medo</h2>
 
-			<p>Em uma sociedade guiada pela fé e pelas superstições, acontecimentos inexplicáveis podem gerar desconfiança e acusações.
-				O MALEFICIUM nasceu para reunir essas histórias em um só lugar.
-			</p>
-
-			<a href="cadastro.html">Conheça a comunidade</a>
-		</div>
-
-		<div class="hero-img">
-				<h2>MALEFICIUM</h2>
-			<p>A COMUNIDADE DOS MISTÉRIOS</p>
-		<div class="line">
-			REGISTRE - COMPARTILHE - DISCUTA
-		</div>
-	</section>
-
-	<section class="problema" id="problema">
-		<span>O PROBLEMA</span>
-
-		<h2>O medo cresce onde faltam informações.</h2>
-
-		<p>Moradores presenciam acontecimentos estranhos, mas não possuem um espaço para compartilhar
-			experiências e comparar relatos. Rumores e superstições podem ser tratados como verdades,
-			alimentando suspeitas e acusações injustas.
+		<p>Relatos estranhos, acontecimentos misteriosos e superstições fazem parte da 
+			vida dos moradores. Mas será que todos conhecem a verdade?
 		</p>
 
-		<div class="cards">
-			
+		<a href="cadastro.html" class="botao">Conheça a comunidade</a>
+	</section>
+
+	<section id="problema" class="conteudo">
+		<h2>Problema</h2>
+
+		<p>Na sociedade medieval, a falta de comunicação fazia com que acontecimentos desconhecidos fossem
+			interpretados através de rumores e superstições
+		</p>
+
+		<div class="cartoes">
+			<div class="cartao"> <h3>Rumores</h3> <p>Histórias se espalham sem confirmação.</p> </div>
+			<div class="cartao"> <h3>Desconfiança</h3> <p>O medo provoca conflitos entre moradores</p> </div>
+			<div class="cartao"> <h3>superstições</h3> <p>Eventos estranhos são associados à bruxaria</p> </div>
+		</div>
+
+		<button onclick="mostrarProblema()">Entender melhor</button>
+
+		<p id="texto_problema" class="escondido" style="display: none;">Sem registros ou troca de experiências, cada pessoa cria sua própria explicação,
+			aumentando os boatos e as acusações injustas.
+		</p>
+	</section>
+
+	<section id="solucao" class="solucao">
+
+		<img src="img/istockphoto-1085374940-612x612-removebg-preview.png" alt="">
+
+		<div class="texto_solucao">
+
+			<h2>Conheça o MALEFICIUM</h2>
+			<p>Uma comunidade criada para conectar moradores e monges, para registrar acontecimentos e compartilhar diferentes
+				interpretações sobre os mistérios.
+			</p>
+
+			<button onclick="mostrarSolucao()">Como funciona?</button>
+
+			<p id="texto_solucao" class="escondido" style="display: none;">Os moradores podem publicar relatos, encontrar acontecimentos
+				semelhantes e comentar suas opiniões. Assim, diferentes versões podem ser discutidas.
+			</p>
+
 		</div>
 	</section>
 
+	<section class="final">
+
+		<img src="img/simbolos-de-bruxaria-13_xl-removebg-preview.png" alt="">
+
+		<div class="texto_final">
+			<h2>Todo mistério merece ser discutido</h2>
+
+			<p>compartilhe sua história. Conheça outras versões.</p>
+			<a href="cadastro.html" class="botao">Faça parte do MALEFICIUM</a>
+		</div>
+	</section>
+
+	<footer>
+		<h3>MALEFICIUM</h3>
+		<p>A comunidade dos mistérios - Europa, 1380</p>
+	</footer>
+
 	<script src="js/script.js"></script>
+
 </body>
 </html>
